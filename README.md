@@ -14,7 +14,7 @@ Break-Buddy/
 
 ## Extension
 
-**Path:** `extensi
+**Path:** `extens
 
 ### Download from the marke
 
